@@ -9,7 +9,7 @@ profile: false
 commentable: false
 
 image:
-  filename: IMG_8319.JPG
+  filename: Image2.JPG
   focal_point: Center
   preview_only: true
 ---
@@ -20,12 +20,12 @@ image:
 
 — 연구실 일동
 
-{{< figure src="IMG_8319.JPG" >}}
+{{< figure src="Image2.JPG" >}}
 
-{{< figure src="IMG_8357.JPG" >}}
+{{< figure src="Image1.JPG" >}}
 
-{{< figure src="IMG_8391.JPG" >}}
+{{< figure src="Image3.JPG" >}}
 
-{{< figure src="IMG_9552.JPG" >}}
+{{< figure src="Image11.JPG" >}}
 
-{{< figure src="IMG_9559.JPG" >}}
+{{< figure src="Image22.JPG" >}}

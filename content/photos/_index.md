@@ -13,7 +13,7 @@ sections:
         folders:
           - photos
       sort_by: Weight
-      sort_ascending: true
+      sort_ascending: false
     design:
       view: card
       columns: '1'

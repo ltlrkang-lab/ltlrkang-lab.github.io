@@ -7,7 +7,7 @@ sections:
     id: photo-albums
     content:
       title: Photos
-      text: '연구실의 일상과 활동을 담은 앨범입니다.'
+      text: '연구실의 일상과 활동'
       count: 0
       filters:
         folders:

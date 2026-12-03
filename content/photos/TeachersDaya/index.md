@@ -1,5 +1,6 @@
 ---
 title: '스승의 날 💐'
+weight: 202605
 type: page
 summary: '2026년 5월'
 show_date: false

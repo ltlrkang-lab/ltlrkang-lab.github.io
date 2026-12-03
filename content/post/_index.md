@@ -1,11 +1,18 @@
 ---
-title: Latest News
+title: News
+type: landing
 
-# Listing view
-view: compact
-
-# Optional banner image (relative to `assets/media/` folder).
-banner:
-  caption: ''
-  image: ''
+sections:
+  - block: markdown
+    content:
+      title: News
+      text: |
+        <p style="text-align:center; font-size:18px; line-height:1.8;">
+        This page is currently being updated.<br>
+        Please check back soon.
+        </p>
+    design:
+      columns: '1'
+      spacing:
+        padding: ['100px', '0', '140px', '0']
 ---

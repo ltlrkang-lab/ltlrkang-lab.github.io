@@ -21,10 +21,12 @@ sections:
             의료 및 다양한 분야의 문제를 해결하는 연구를 진행합니다.
           </p>
 
+          <!--
           <p style="font-size:16px; line-height:1.8; margin-bottom:20px; word-break:keep-all;">
             특히 Multi-modal 데이터를 활용한 딥러닝 모델링과<br>
             임상 데이터 분석에 강점을 가지고 있습니다.
           </p>
+          -->
 
           <h2 style="display:inline-block; color:#fff; font-size:1.2rem; font-weight:500; letter-spacing:2px; margin:60px 0 20px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.3);">
             RECRUITING
@@ -42,11 +44,14 @@ sections:
 
           <ul style="list-style:none; padding:0; margin:0; font-size:16px; line-height:1.8;">
             <li style="margin-bottom:10px;">Deep Learning</li>
-            <li style="margin-bottom:10px;">Machine Learning</li>
             <li style="margin-bottom:10px;">Medical AI</li>
             <li style="margin-bottom:10px;">Big Data Analysis</li>
+            <li style="margin-bottom:10px;">Organoid</li>
+
+          
           </ul>
 
+          <!--
           <h2 style="display:inline-block; color:#fff; font-size:1.2rem; font-weight:500; letter-spacing:2px; margin:60px 0 20px; padding-bottom:10px; border-bottom:1px solid rgba(255,255,255,0.3);">
             R&amp;D PROJECTS
           </h2>
@@ -56,6 +61,7 @@ sections:
             <li style="margin-bottom:10px;">Medical Image Analysis with AI</li>
             <li style="margin-bottom:10px;">Clinical Data Science Project</li>
           </ul>
+          -->
 
         </div>
 

@@ -9,13 +9,19 @@ profile: false
 commentable: false
 
 image:
-  filename: photo01.jpg
+  filename: IMG_1836.jpg
   focal_point: Center
   preview_only: true
 ---
 
-{{< figure src="photo01.jpg" >}}
+{{< figure src="IMG_1836.jpg" >}}
 
-{{< figure src="photo02.jpg" >}}
+{{< figure src="IMG_1840.jpg" >}}
 
-{{< figure src="photo03.jpg" >}}
+{{< figure src="IMG_1832.jpg" >}}
+
+{{< figure src="IMG_1836.jpg" >}}
+
+{{< figure src="IMG_1838.jpg" >}}
+
+{{< figure src="IMG_1837.jpg" >}}

@@ -12,7 +12,8 @@ sections:
       filters:
         folders:
           - photos
-      order: desc
+      sort_by: Weight
+      sort_ascending: true
     design:
       view: card
       columns: '1'

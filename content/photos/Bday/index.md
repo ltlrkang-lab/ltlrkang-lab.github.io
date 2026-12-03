@@ -1,5 +1,5 @@
 ---
-title: '교수님 생신파티'
+title: '교수님 Birthday party 🎉'
 type: page
 summary: '2026.12'
 show_date: false

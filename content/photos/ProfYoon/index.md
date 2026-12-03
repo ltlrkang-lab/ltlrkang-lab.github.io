@@ -1,5 +1,6 @@
 ---
 title: '윤엽 교수님 퇴임식'
+weight: 202602
 type: page
 summary: '2026년 2월'
 show_date: false

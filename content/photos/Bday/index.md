@@ -16,12 +16,8 @@ image:
 
 {{< figure src="IMG_1836.jpg" >}}
 
-{{< figure src="IMG_1840.jpg" >}}
+{{< figure src="IMG_1840.JPG" >}}
 
-{{< figure src="IMG_1832.heic" >}}
+{{< figure src="IMG_1838.JPG" >}}
 
-{{< figure src="IMG_1836.jpg" >}}
-
-{{< figure src="IMG_1838.jpg" >}}
-
-{{< figure src="IMG_1837.jpg" >}}
+{{< figure src="IMG_1837.JPG" >}}

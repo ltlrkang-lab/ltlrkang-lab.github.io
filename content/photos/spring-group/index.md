@@ -16,4 +16,7 @@ image:
 
 벚꽃 나들이 🌸~~
 
-{{< figure src="welcome.jpg" alt="벚꽃을 배경으로 촬영한 LTLR 연구실 단체사진" caption="LTLR Lab" >}}
+{{< figure src="welcome.jpg" >}}
+{{< figure src="IMG_8391.JPG" >}}
+{{< figure src="IMG_9555.JPG" >}}
+{{< figure src="IMG_9559.JPG" >}}

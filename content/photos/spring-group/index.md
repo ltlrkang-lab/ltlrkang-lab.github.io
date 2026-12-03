@@ -1,5 +1,6 @@
 ---
 title: '벚꽃 나들이 🌸~~'
+weight: 202604
 type: page
 summary: '2026년 4월'
 show_date: false

@@ -1,5 +1,6 @@
 ---
 title: '교수님 Birthday party 🎉'
+weight: 202612
 type: page
 summary: '2026년 12월'
 show_date: false

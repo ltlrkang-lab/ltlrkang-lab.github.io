@@ -2,19 +2,22 @@
 title:
 date: 2022-10-24
 type: landing
-sections:
-  - block: hero
+  - block: markdown
     content:
-      title: |
-        Lab of Translational
-        Liver Research
-      image:
-        filename: welcome.jpg
-      text: |
-        <br>
-        Samsung Advanced Institute of Health Sciences and Technology (SAIHST)<br>
-        Samsung Medical Center<br>
-        여러 간 질환 극복을 위한 중개연구를 수행합니다.
+      title: ''
+      text: ''
+    design:
+      columns: '1'
+      background:
+        image:
+          filename: welcome.jpg
+          filters:
+            brightness: 1
+          size: cover
+          position: center
+          parallax: false
+      spacing:
+        padding: ['280px', '0', '280px', '0']
   - block: collection
     content:
       title: Latest News

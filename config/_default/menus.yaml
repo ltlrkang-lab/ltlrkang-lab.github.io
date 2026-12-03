@@ -1,34 +1,38 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
 main:
   - name: Home
-    url: '#'
+    url: /
     weight: 10
+
   - name: Research
-    url: research
+    url: /research/
     weight: 20
+
   - name: People
     url: '#'
     weight: 30
+
   - name: Professor
-    url: people/professor/
+    url: /people/professor/
     parent: People
     weight: 31
+
   - name: Researcher
-    url: people/researcher/
+    url: /people/researcher/
     parent: People
     weight: 32
+
   - name: Publication
-    url: publication
+    url: /publication/
     weight: 40
+
   - name: News
-    url: post
+    url: /post/
     weight: 50
+
   - name: Photos
-    url: Lab-photos
+    url: /photos/
     weight: 60
+
   - name: Contact
-    url: contact
+    url: /contact/
     weight: 70

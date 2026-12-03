@@ -16,7 +16,8 @@ image:
 
 
 
-{{< figure src="welcome.jpg" >}}
+{{< figure src="IMG_8319.JPG" >}}
+{{< figure src="IMG_8357.JPG" >}}
 {{< figure src="IMG_8391.JPG" >}}
-{{< figure src="IMG_9555.JPG" >}}
+{{< figure src="IMG_9552.JPG" >}}
 {{< figure src="IMG_9559.JPG" >}}

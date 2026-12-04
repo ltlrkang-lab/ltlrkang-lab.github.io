@@ -1,5 +1,5 @@
 ---
-title: Researcher
+title: Members
 type: landing
 sections:
   - block: people

@@ -11,8 +11,9 @@ sections:
       text: |
         <div style="max-width:800px; margin:0 auto; padding:0 20px; text-align:center; color:#fff; font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;">
 
-          <h1 style="color:#fff; font-size:2.5rem; font-weight:400; letter-spacing:2px; margin:0 0 50px;">
-            LTLR LAB
+          <h1 style="color:#fff; font-size:clamp(24px, 5vw, 40px); font-weight:400; line-height:1.35; letter-spacing:1px; text-transform:none; margin:0 0 50px;">
+            Lab of Translational<br>
+            Liver Research
           </h1>
 
           <p style="font-size:16px; line-height:1.8; margin-bottom:20px; word-break:keep-all;">

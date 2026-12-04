@@ -16,7 +16,7 @@ main:
     parent: People
     weight: 31
 
-  - name: Researcher
+  - name: Members
     url: /people/researcher/
     parent: People
     weight: 32

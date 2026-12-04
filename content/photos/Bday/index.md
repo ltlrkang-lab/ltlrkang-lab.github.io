@@ -10,12 +10,10 @@ profile: false
 commentable: false
 
 image:
-  filename: IMG_1836.jpg
+  filename: IMG_1840.jpg
   focal_point: Center
   preview_only: true
 ---
-
-{{< figure src="IMG_1836.jpg" >}}
 
 {{< figure src="IMG_1840.JPG" >}}
 
